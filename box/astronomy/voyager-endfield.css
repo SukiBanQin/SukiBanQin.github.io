@@ -411,6 +411,225 @@ h2 {
   flex: 1 1 auto;
   padding: 8px;
   background: var(--ark-canvas);
+  overflow: hidden;
+  overflow: clip;
+}
+
+.chartbox.is-3d {
+  min-height: 460px;
+}
+
+.chartbox.is-3d svg#chart {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.stage3d {
+  position: absolute;
+  inset: 8px;
+  z-index: 1;
+  display: none;
+  background: var(--ark-canvas);
+  touch-action: none;
+}
+
+.chartbox.is-3d .stage3d {
+  display: block;
+}
+
+.stage3d canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+  outline: none;
+}
+
+.stage3d canvas:active {
+  cursor: grabbing;
+}
+
+.hud3d {
+  position: absolute;
+  inset: 8px;
+  z-index: 2;
+  display: none;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.chartbox.is-3d .hud3d {
+  display: block;
+}
+
+.hud3d-label,
+.hud3d-probe {
+  position: absolute;
+  left: 0;
+  top: 0;
+  white-space: nowrap;
+  pointer-events: auto;
+  cursor: pointer;
+  user-select: none;
+  font-family: var(--sans);
+  font-size: 11px;
+  line-height: 1.25;
+  padding: 1px 4px;
+  border-radius: 2px;
+  color: var(--ark-ink);
+  text-shadow: 0 1px 4px var(--ark-canvas);
+  transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease;
+}
+
+.hud3d-label:hover {
+  color: var(--ark-signal);
+  background: rgb(20 22 25 / 84%);
+}
+
+.hud3d-label.is-locked {
+  color: var(--ark-paper);
+  background: var(--ark-signal);
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.hud3d-label.is-earth {
+  color: var(--ark-signal);
+  font-weight: 700;
+}
+
+.hud3d-label.is-earth.is-locked {
+  color: var(--ark-paper);
+}
+
+.hud3d-label.is-host {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.hud3d-label.is-moon {
+  font-size: 10.5px;
+  color: var(--ark-ink-2);
+}
+
+.hud3d-label.is-moon.is-retro {
+  color: var(--ark-danger);
+}
+
+.hud3d-label.is-moon.is-locked {
+  color: var(--ark-paper);
+}
+
+.hud3d-probe {
+  padding: 2px 6px;
+  border: 1px solid var(--ark-border-strong);
+  border-left: 2px solid var(--ark-signal);
+  border-radius: 2px;
+  background: var(--ark-surface-card);
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--ark-ink);
+}
+
+.hud3d-probe.is-v2 {
+  border-left-color: var(--ark-v2);
+}
+
+.hud3d-probe.is-sel,
+.hud3d-probe:hover {
+  border-color: var(--ark-signal);
+}
+
+.hud3d-probe.is-locked {
+  border-color: var(--ark-signal);
+  background: var(--ark-signal);
+  color: var(--ark-paper);
+  font-weight: 700;
+  text-shadow: none;
+}
+
+.hud3d-meta {
+  position: absolute;
+  left: 14px;
+  bottom: 12px;
+  max-width: min(440px, calc(100% - 130px));
+  padding: 6px 10px;
+  border: 1px solid var(--ark-border);
+  border-left: 2px solid var(--ark-signal);
+  border-radius: 2px;
+  background: var(--ark-surface-card);
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.45;
+  color: var(--ark-ink-2);
+  pointer-events: auto;
+}
+
+.hud3d-meta strong {
+  display: block;
+  color: var(--ark-signal);
+  letter-spacing: 0.08em;
+}
+
+.hud3d-meta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.hud3d-back-btn {
+  appearance: none;
+  border: 1px solid var(--ark-border-strong);
+  border-radius: 2px;
+  background: var(--ark-surface);
+  color: var(--ark-ink);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  padding: 3px 8px;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.hud3d-back-btn.is-primary {
+  border-color: var(--ark-signal);
+  color: var(--ark-signal);
+}
+
+.hud3d-back-btn:hover {
+  background: var(--ark-signal);
+  border-color: var(--ark-signal);
+  color: var(--ark-paper);
+}
+
+.loading3d {
+  position: absolute;
+  left: 18px;
+  bottom: 16px;
+  z-index: 5;
+  display: none;
+  padding: 4px 10px;
+  border: 1px solid var(--ark-border-strong);
+  border-left: 2px solid var(--ark-signal);
+  border-radius: 2px;
+  background: var(--ark-surface-card);
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  color: var(--ark-ink);
+  pointer-events: none;
+}
+
+.chartbox.is-3d .loading3d {
+  display: block;
+}
+
+.loading3d.is-ready:not(.on) {
+  display: none !important;
 }
 
 .reticle-corner {
@@ -528,7 +747,9 @@ svg#chart {
   position: absolute;
   z-index: 9;
   min-width: 232px;
-  max-width: 296px;
+  max-width: min(296px, calc(100% - 16px));
+  max-height: calc(100% - 16px);
+  overflow-y: auto;
   pointer-events: none;
   background: var(--ark-surface-card);
   border: 1px solid var(--ark-border-strong);
@@ -1693,6 +1914,19 @@ input[type="range"]#scrub::-moz-range-thumb {
     bottom: 10px;
   }
 
+  .chartbox.is-3d {
+    min-height: 340px;
+  }
+
+  .bcard {
+    min-width: 196px;
+    padding: 9px 10px;
+  }
+
+  .hud3d-meta {
+    display: none !important;
+  }
+
   #cursor {
     display: none !important;
   }
@@ -1710,6 +1944,9 @@ input[type="range"]#scrub::-moz-range-thumb {
   .sys-chip,
   .zbtn,
   .bcard-focus-btn,
+  .hud3d-label,
+  .hud3d-probe,
+  .hud3d-back-btn,
   .moon-orbit,
   .ps-btn,
   .btn,

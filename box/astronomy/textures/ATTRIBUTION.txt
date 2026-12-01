@@ -1,0 +1,10 @@
+Planetary, lunar, ring, solar, and Milky Way sky textures in this directory are derived from Solar System Scope Textures:
+https://www.solarsystemscope.com/textures/
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+(Includes 2K solar-system maps and on-demand desktop 4K Earth day/cloud maps derived from the 8K Solar System Scope sources.)
+
+Pluto (pluto.jpg) and Charon (charon.jpg) global mosaics are derived from NASA / JHUAPL / SwRI New Horizons public domain imagery (LORRI / Ralph MVIC mosaics, with polar un-imaged blind zones filled by seamless hemispheric texture synthesis).
+Galilean moons (io.jpg, europa.jpg, ganymede.jpg, callisto.jpg), Enceladus (enceladus.jpg), Triton (triton.jpg), and Phobos (phobos.jpg) global maps are derived from NASA / JPL-Caltech / USGS / DLR Voyager, Galileo, Viking, and Cassini public domain planetary cartography mosaics via Wikimedia Commons.
+
+Modifications: Resized, seamless polar blind-zone texture synthesis where required, and re-encoded to JPEG/PNG for responsive web WebGL rendering.
