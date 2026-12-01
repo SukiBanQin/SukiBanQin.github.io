@@ -284,6 +284,79 @@ h2 {
   background: var(--ark-surface);
 }
 
+.toolbar-r {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+#btn-moons {
+  border: 1px solid var(--ark-border-strong);
+  border-radius: 2px;
+  background: var(--ark-canvas);
+}
+
+#btn-moons.on {
+  border-color: var(--ark-signal);
+  background: var(--ark-signal);
+  color: var(--ark-paper);
+}
+
+.sysbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  border-bottom: 1px solid var(--ark-border);
+  background: var(--ark-canvas);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+}
+
+.sysbar::-webkit-scrollbar {
+  display: none;
+}
+
+.sysbar-tag {
+  flex: 0 0 auto;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--ark-muted);
+  padding-right: 4px;
+}
+
+.sys-chip {
+  appearance: none;
+  flex: 0 0 auto;
+  border: 1px solid var(--ark-border);
+  border-radius: 2px;
+  background: var(--ark-surface);
+  color: var(--ark-ink-2);
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  padding: 3px 9px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.sys-chip:hover {
+  color: var(--ark-ink);
+  border-color: var(--ark-border-strong);
+  background: var(--ark-surface-2);
+}
+
+.sys-chip.on {
+  background: var(--ark-signal);
+  border-color: var(--ark-signal);
+  color: var(--ark-paper);
+  font-weight: 700;
+}
+
 .seg-group {
   display: inline-flex;
   align-items: stretch;
@@ -402,6 +475,47 @@ svg#chart {
   opacity: 1;
 }
 
+.zoom-ctl {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 5;
+  display: inline-flex;
+  border: 1px solid var(--ark-border-strong);
+  border-radius: 2px;
+  background: var(--ark-surface-card);
+}
+
+.zbtn {
+  appearance: none;
+  border: 0;
+  border-right: 1px solid var(--ark-border);
+  background: transparent;
+  color: var(--ark-ink-2);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 7px;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.zbtn:last-child {
+  border-right: 0;
+}
+
+.zbtn:hover {
+  background: var(--ark-signal);
+  color: var(--ark-paper);
+}
+
+.moon-orbit {
+  transition: stroke 140ms ease, stroke-width 140ms ease;
+}
+
 #chart.grab {
   cursor: grab;
 }
@@ -499,6 +613,42 @@ svg#chart {
   padding-top: 7px;
 }
 
+.bcard-moons {
+  margin-top: 7px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ark-muted);
+}
+
+.bcard-moons b {
+  color: var(--ark-ink);
+  font-weight: 600;
+}
+
+.bcard-focus-btn {
+  appearance: none;
+  margin-top: 8px;
+  width: 100%;
+  padding: 5px 8px;
+  border: 1px solid var(--ark-border-strong);
+  border-radius: 2px;
+  background: var(--ark-surface);
+  color: var(--ark-signal);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.bcard-focus-btn:hover {
+  background: var(--ark-signal);
+  border-color: var(--ark-signal);
+  color: var(--ark-paper);
+}
+
 .legend {
   display: flex;
   gap: 12px;
@@ -531,6 +681,20 @@ svg#chart {
 
 .legend-dot.planet {
   background: var(--ark-ink-2);
+}
+
+.legend-dot.moon {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ark-v2);
+  border: 1px solid var(--ark-ink);
+}
+
+.legend-dot.dwarf {
+  width: 10px;
+  height: 2px;
+  border-top: 2px dotted var(--ark-ink-2);
 }
 
 .legend-dot.v1 {
@@ -1516,6 +1680,19 @@ input[type="range"]#scrub::-moz-range-thumb {
     margin-left: 0;
   }
 
+  .toolbar {
+    padding: 8px 10px;
+  }
+
+  .sysbar {
+    padding: 6px 10px;
+  }
+
+  .zoom-ctl {
+    right: 10px;
+    bottom: 10px;
+  }
+
   #cursor {
     display: none !important;
   }
@@ -1530,6 +1707,10 @@ input[type="range"]#scrub::-moz-range-thumb {
   }
 
   .chip,
+  .sys-chip,
+  .zbtn,
+  .bcard-focus-btn,
+  .moon-orbit,
   .ps-btn,
   .btn,
   .mc,
