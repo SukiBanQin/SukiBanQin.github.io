@@ -2609,6 +2609,7 @@ export function createVoyager3D(host) {
   let active = false;
   let pageVisible = !document.hidden;
   let inViewport = true;
+  let hostVisible = true;
   let contextLost = false;
   let rafId = 0;
   let lastTs = 0;
@@ -2616,6 +2617,10 @@ export function createVoyager3D(host) {
   let dirtyRender = true;
   let width = 920;
   let height = 640;
+
+  function isRunnable() {
+    return active && pageVisible && inViewport && hostVisible && !contextLost;
+  }
 
   function resizeToContainer() {
     const rect = stageEl.getBoundingClientRect();
@@ -2634,7 +2639,7 @@ export function createVoyager3D(host) {
   if (window.ResizeObserver) {
     ro = new window.ResizeObserver(() => {
       resizeToContainer();
-      if (active) renderFrame(0);
+      if (isRunnable()) renderFrame(0);
     });
     ro.observe(stageEl);
   }
@@ -2732,7 +2737,7 @@ export function createVoyager3D(host) {
 
   function frameLoop(ts) {
     rafId = 0;
-    if (!active || !pageVisible || !inViewport || contextLost) return;
+    if (!isRunnable()) return;
     if (!lastTs) lastTs = ts;
     const dt = Math.min(0.05, (ts - lastTs) / 1000);
     lastTs = ts;
@@ -2749,7 +2754,7 @@ export function createVoyager3D(host) {
   }
 
   function scheduleLoop() {
-    if (active && pageVisible && inViewport && !contextLost) {
+    if (isRunnable()) {
       if (!rafId) {
         dirtyRender = true;
         rafId = requestAnimationFrame(frameLoop);
@@ -2759,12 +2764,20 @@ export function createVoyager3D(host) {
     }
   }
 
+  function setHostVisible(next) {
+    const v = Boolean(next);
+    if (hostVisible === v) return;
+    hostVisible = v;
+    if (v && active) dirtyRender = true;
+    scheduleLoop();
+  }
+
   function setActive(next) {
     active = Boolean(next);
     if (active) {
       resizeToContainer();
       syncSceneData();
-      renderFrame(0);
+      if (hostVisible) renderFrame(0);
       scheduleLoop();
     } else {
       stopLoop();
@@ -2789,6 +2802,7 @@ export function createVoyager3D(host) {
 
   return {
     setActive,
+    setHostVisible,
     sync: syncSceneData,
     rebuildScale: () => {
       applySolarScaleMetrics();
@@ -2824,6 +2838,7 @@ export function createVoyager3D(host) {
       }
       return {
         active,
+        hostVisible,
         focusSystem: host.getFocusSystem(),
         scaleKey: host.getScaleKey(),
         dist: camSpherical.dist,
