@@ -20,15 +20,6 @@
   </url>
   
   <url>
-    <loc>https://www.ibanqin.com/posts/8f5ec72c.html</loc>
-    
-    <lastmod>2026-12-05</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.ibanqin.com/posts/e0171cb8.html</loc>
     
     <lastmod>2026-11-01</lastmod>
@@ -544,13 +535,6 @@
     <priority>0.2</priority>
   </url>
   
-  <url>
-    <loc>https://www.ibanqin.com/tags/%E6%B5%8B%E8%AF%95/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
 
   
   <url>
@@ -576,13 +560,6 @@
   
   <url>
     <loc>https://www.ibanqin.com/categories/3D%E5%BB%BA%E6%A8%A1%E5%92%8C%E6%B8%B2%E6%9F%93/</loc>
-    <lastmod>2026-12-05</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.ibanqin.com/categories/%E6%B5%8B%E8%AF%95/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
