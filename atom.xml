@@ -6,7 +6,7 @@
   <link href="https://www.ibanqin.com/atom.xml" rel="self"/>
   
   <link href="https://www.ibanqin.com/"/>
-  <updated>2026-12-22T14:37:53.855Z</updated>
+  <updated>2026-12-26T17:03:24.234Z</updated>
   <id>https://www.ibanqin.com/</id>
   
   <author>
@@ -16,6 +16,29 @@
   
   <generator uri="https://hexo.io/">Hexo</generator>
   
+  
+  <entry>
+    <title>神清气爽身体</title>
+    <link href="https://www.ibanqin.com/posts/be724875.html"/>
+    <id>https://www.ibanqin.com/posts/be724875.html</id>
+    <published>2026-12-26T17:03:24.000Z</published>
+    <updated>2026-12-26T17:03:24.234Z</updated>
+    
+    <content type="html"><![CDATA[<p>2026/12/26，昨天是9月份开学以来到现在最爽的一次起床，一天都是神清气爽的，做事全是事半功倍，下午“去了塔台坐了航班”之后在此基础上更加舒服了，规律和之前的区别是</p><blockquote><p><em>四天早八身体很疲倦 +  晚上喝了标准糖拿铁 + 两个周“不去塔台坐了航班” + 大睡特睡到没人影响的自然醒（指的是早上不会因为奇奇怪怪的事情醒来一次）</em></p></blockquote><p>平常怎么都会被室友早上弄醒一次</p>]]></content>
+    
+    
+    <summary type="html">粗略记录</summary>
+    
+    
+    
+    <category term="生活记录" scheme="https://www.ibanqin.com/categories/%E7%94%9F%E6%B4%BB%E8%AE%B0%E5%BD%95/"/>
+    
+    
+    <category term="杂谈" scheme="https://www.ibanqin.com/tags/%E6%9D%82%E8%B0%88/"/>
+    
+    <category term="短篇" scheme="https://www.ibanqin.com/tags/%E7%9F%AD%E7%AF%87/"/>
+    
+  </entry>
   
   <entry>
     <title>关于行业内使用AI对游戏场景美术的一些思考</title>
@@ -405,27 +428,6 @@
     <category term="杂谈" scheme="https://www.ibanqin.com/tags/%E6%9D%82%E8%B0%88/"/>
     
     <category term="日记" scheme="https://www.ibanqin.com/tags/%E6%97%A5%E8%AE%B0/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>用Hexo + Github Pages + Netlify + Cloudflare(可选)搭建个人博客</title>
-    <link href="https://www.ibanqin.com/posts/2cab3c51.html"/>
-    <id>https://www.ibanqin.com/posts/2cab3c51.html</id>
-    <published>2025-02-04T16:33:04.000Z</published>
-    <updated>2025-02-04T16:33:04.000Z</updated>
-    
-    <content type="html"><![CDATA[<blockquote><p><em>在2025年4月20日我已经更换成了Hexo + Github Pages + Vercel的方式，取消掉了Cloudflare，但是老博客还保留以前的方式</em></p><p><em>其实我就是半吊子啦~</em></p></blockquote><h2 id="为什么要写这个教程">为什么要写这个教程</h2><p>因为我在2022年买的腾讯云服务器过期了，但是我自己个人又没有搞网安编程这一块了，就觉得专门去买服务器可能会很亏，就在想有没有什么白嫖的方法，然后凭借我剩下的关于网络的知识，想到了Gitee，但是Gitee现在不让部署了，好像只有Github可以部署，但是缺点是很慢。</p><hr><h2 id="如何创建Hexo博客">如何创建Hexo博客</h2><p>在我博客右上角搜索按钮，搜搜关键词<code>搭建hexo</code>两个字就可以搜出来教程了</p><h2 id="在Github上创建仓库">在Github上创建仓库</h2><p>注册一个Github账号，然后创建一个仓库，网页的话在右上角，如下图所示。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2F%E5%88%9B%E5%BB%BA%E4%BB%93%E5%BA%93.webp" alt="创建仓库"></p><p>然后按照下图创建完毕即可，名字什么的，仿照填</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2F%E4%BB%93%E5%BA%93%E5%88%9B%E5%BB%BA%E5%AE%8C%E6%AF%95.webp" alt="仓库创建完毕"></p><p>回到<code>Code</code>页面，然后如下图把我下面截图打马赛克的地方复制，然后放在你Hexo博客<code>根目录</code>下的<code>_config.yml</code>文件里面，还是如下图截图位置粘贴即可。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2F%E5%A4%8D%E5%88%B6.webp" alt="复制"></p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2F%E7%B2%98%E8%B4%B4%E5%88%B0%E7%BA%A2%E8%89%B2%E9%A9%AC%E8%B5%9B%E5%85%8B%E7%9A%84%E5%9C%B0%E6%96%B9.webp" alt="粘贴到红色马赛克地方"></p><hr><h3 id="配置id-rsa和id-rsa-pub、解决github-Push-rejected报错和一个小问题">配置id_rsa和id_rsa.pub、解决github Push rejected报错和一个小问题</h3><p>今天折腾了一天，遇到两个报错这个是其中之一，然后才知道原来要配置这个，如果你之前配置过git，或者是如下提示报错（找不到报错截图了，但是这个报错肯定是这样的）</p><blockquote><p>Please make sure you have the correct access rights and the repository exist</p></blockquote><p>打开你的桌面，然后鼠标右键打开<code>Git bash</code> 然后输入</p><figure class="highlight stylus"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.name</span> <span class="string">&quot;你的github昵称&quot;</span></span><br><span class="line">git config <span class="attr">--global</span> user<span class="selector-class">.email</span> <span class="string">&quot;你注册github的邮箱&quot;</span></span><br></pre></td></tr></table></figure><p>然后打开路径<code>C:\Users\你的用户名\.ssh</code>，删掉里面的·<code>id_rsa</code>和<code>id_rsa.pub</code>重新配置一个，在<code>.ssh</code>这个目录下面，打<code>Git Bash</code>，输入代码。</p><figure class="highlight excel"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">ssh-keygen -<span class="built_in">t</span> rsa -C <span class="string">&quot;你的邮箱&quot;</span></span><br></pre></td></tr></table></figure><p>之后一路回车创建完毕，此时此刻你<code>.ssh</code>这个文件夹下就重新生成了<code>id_rsa</code>和<code>id_rsa.pub</code>，然后使用记事本打开<code>id_rsa.pub</code>这个文件，把这个文件里面的内容复制，然后点击你Github右上角的头像找到设置之后，如下图操作</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fsshandgpg.webp" alt=""></p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fsshkey.webp" alt="添加SSH KEY"></p><p>添加之后大功告成，就可以使用<code>hexo d</code>命令把你的Hexo博客文件推送到你的Github仓库了，正常情况下是解决了，如果你和我一样遇到了如下报错。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Ferror.webp" alt="github Push rejected报错"></p><p>报错原因可能是<code>Github的保护机制引起rejected</code>然后你就可以，点你Github右上角的头像进入设置，关掉如下图的设置，原本是<code>disable</code>然后关掉之后变成了<code>Enable</code></p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fcodeandsecurity.webp" alt=""></p><p>然后打开你Hexo项目仓库的设置，往下翻找到<code>Secret scanning</code>原本是<code>disable</code>然后关掉之后变成了<code>Enable</code>。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fsetp.webp" alt=""></p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fsecret.webp" alt=""></p><p>这样一通操作完毕之后，再次重新<code>hexo d</code>之后就可以部署成功了。</p><p>其实我这里遇到一个小问题，就是我<code>_config.yml</code>默认分支是<code>master</code>我把配置文件master也修改成main没用，每次推送上来都还是自动给我创建一个master分支，于是我把默认分支修改成了master，并且删掉了main（感觉非常不专业，但是也所谓了能用就行）</p><p>然后就可以使用，Github给你分配的域名访问了</p><figure class="highlight stylus"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">xxx<span class="selector-class">.github</span><span class="selector-class">.io</span></span><br><span class="line">你创建的仓库名称<span class="selector-class">.github</span>.io</span><br></pre></td></tr></table></figure><p>至此，部署到Github完毕！</p><hr><h2 id="Github接Netlify">Github接Netlify</h2><p>Netlify免费版其实也够个人用户用了，除非博客真的很火。</p><p>打开<a href="https://www.netlify.com/">Netlify官网</a>注册一个账号，然后按照提示绑定你的Github，选择免费版本，然后输入你的团队名称，比如Hexo，然后选择你的Hexo项目，如下图所示。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fnetlify.webp" alt=""></p><p>然后来到如下设置，只需要修改如图所示的位置，这个位置是Netlify，给你的域名，用来访问的，然后完成即可</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fnetlify_site_name.webp" alt=""></p><p>等待构建完成之后，打开图片所示的域名，也就是你刚刚创建的名字的那个地方所填写的域名，就可以访问你的博客了，Netlify我感觉速度还挺快。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fnew_domain.webp" alt=""></p><p>然后上面的红色箭头是设置你自己的域名，添加完自己的域名之后还需要去你购买域名的服务商那边添加解析，在比如阿里云，腾讯云，我这里是阿里云如下图所示，这里添加的解析就是刚刚<code>Netlify</code>创建的那个域名，</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Faliyun.webp" alt=""></p><table><thead><tr><th>主机记录</th><th>记录类型</th><th>解析请求来源</th><th>记录值</th><th>TTL</th><th>状态</th><th>备注</th><th style="text-align:center">创建时间</th></tr></thead><tbody><tr><td>www</td><td>CNAME</td><td>默认</td><td>banqin.netlify.app</td><td>10</td><td>启用</td><td>-</td><td style="text-align:center">2022-01-18 00:08:48</td></tr><tr><td>@</td><td>CNAME</td><td>默认</td><td>banqin.netlify.app</td><td>10</td><td>启用</td><td>-</td><td style="text-align:center">2021-10-20 20:31:52</td></tr></tbody></table><p>创建完成之后，回到刚刚Netlify的页面，验证然后获取一下证书即可完成，如下图。</p><p><img src="coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2FSSL_certi.webp" alt=""></p><p>至此Github接Netlify配置完毕</p><hr><h2 id="配置Cloudflare加速-可选">配置Cloudflare加速(可选)</h2><p>为什么是可选呢，因为我自己实际测试下来，光接一个Netlify速度好像就可以了，有些时候装了Cloudflare速度还会变慢，但是有些时候还是有用，所以还是看情况安装。</p><ul><li>打开<a href="www.cloudflare.com">Cloudflare</a>官网注册一个账号</li><li>添加站点</li></ul><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fregir_cloudflare.webp" alt=""></p><p>如上图所示，然后选择免费版本，之后就会扫描你的站点的DNS记录，如果不正确需要手动添加删除，如下图我是配置好了。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2FCNAME.webp" alt=""></p><p>之后按照最后的提示去修改DNS即可，我这里是阿里云阿里云修改位置所示图2，这样修改完成之后，官方会提示大概在24小时以内会完成，但是其实不会这么久，收到官方发的邮件就可以。</p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fjihuo_cloudflare.webp" alt="提示修改DNS"></p><p><img src="https://coscdn.ibanqin.com/images%2Farticleimage%2F2025%2F2025-2%2Fdns.webp" alt="图2"></p><p>参考学习文章：</p><p><code>[1]: https://blog.grin.cool/blog/hexo-blog</code></p><p><code>[2]: https://blog.csdn.net/crisschan/article/details/136866137</code></p><p><code>[3]: https://blog.csdn.net/weixin_43928112/article/details/131196951</code></p>]]></content>
-    
-    
-    <summary type="html">🥝用Hexo + Github Pages + Netlify + Cloudflare(可选)搭建个人博客</summary>
-    
-    
-    
-    <category term="其他学习笔记" scheme="https://www.ibanqin.com/categories/%E5%85%B6%E4%BB%96%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/"/>
-    
-    
-    <category term="Hexo博客" scheme="https://www.ibanqin.com/tags/Hexo%E5%8D%9A%E5%AE%A2/"/>
     
   </entry>
   
