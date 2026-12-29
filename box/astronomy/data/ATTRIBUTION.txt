@@ -1,0 +1,23 @@
+# 天文馆 Pro 静态数据来源与许可说明
+
+本目录下的数据文件均为本地静态离线 snapshots，用于严格 1:1 真实物理尺度天文观测与天体生物学参考，运行时不发起任何外部网络请求。
+
+1. `stars-bsc5.json`（5,044 颗视星等 <= 6.0 全天真实恒星 + 74 颗中英文亮星索引 + 12 颗天体生物学代表系外行星宿主恒星）
+   - 主星表上游：`stars.6.json` 与 `starnames.json`（来自 [ofrohn/d3-celestial](https://github.com/ofrohn/d3-celestial)，BSD 3-Clause License），数据源自 Hipparcos 星表与 Yale Bright Star Catalog (BSC5)。
+   - 坐标系：ICRS / J2000.0 赤道坐标（EQJ），渲染时经精确黄赤交角 23.4392911° 转换至 J2000 黄道坐标系。
+   - 12 颗系外行星宿主恒星坐标：来自 NASA Exoplanet Archive / CDS SIMBAD 公开星表数据。
+     "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
+
+2. `constellations.json`（IAU 88 星座官方连线折线，含巨蛇座 Ser1/Ser2 两段共 89 条特征）
+   - 上游：`constellations.lines.json`（来自 [ofrohn/d3-celestial](https://github.com/ofrohn/d3-celestial)，BSD 3-Clause License）。
+
+3. 行星与月球星历计算库（`source/libs/astronomy/astronomy.browser.min.js`）
+   - [astronomy-engine](https://github.com/cosinekitty/astronomy) v2.1.19 by Don Cross（MIT License），内置 VSOP87 / ELP2000 模型。
+
+4. 行星与卫星贴图资产（复用 `source/box/astronomy/textures/`）
+   - Solar System Scope (CC BY 4.0) 与 NASA / JPL-Caltech / USGS / JHUAPL / SwRI (New Horizons) 公有领域星图档案，详见 `../textures/ATTRIBUTION.txt`。
+
+5. `exoplanets.json`（10 个天体生物学代表系外行星系离线静态快照，供同尺轨道对比视图使用）
+   - 数据整理自 NASA Exoplanet Archive（含 TRAPPIST-1、Proxima Centauri、Kepler-186、Kepler-442、K2-18、TOI-700、LHS 1140、55 Cancri A、Teegarden's Star、Ross 128）与公开发表同行评议参数。
+   - "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
+   - 宜居带边界模型依据 Kopparapu et al. (2013, ApJ 765, 131; 2014, ApJ 787, L29) 1 M⊕ 四次多项式参数化公式离线计算。

@@ -1,0 +1,231 @@
+{
+  "version": "2026.12.30",
+  "snapshotDate": "2026-12-30",
+  "source": "NASA Exoplanet Archive (Offline Curated Snapshot)",
+  "attribution": "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program.",
+  "solarReference": {
+    "name": "太阳系",
+    "teffK": 5772,
+    "lumSolar": 1.0,
+    "planets": [
+      { "k": "mercury", "name": "水星", "en": "Mercury", "aAu": 0.3871, "color": "#b8ada2" },
+      { "k": "venus", "name": "金星", "en": "Venus", "aAu": 0.7233, "color": "#e6c78e" },
+      { "k": "earth", "name": "地球", "en": "Earth", "aAu": 1.0000, "color": "#5ab4ff" },
+      { "k": "mars", "name": "火星", "en": "Mars", "aAu": 1.5237, "color": "#e07b52" }
+    ]
+  },
+  "systems": [
+    {
+      "id": "trappist1",
+      "name": "TRAPPIST-1",
+      "zh": "特拉比斯特-1",
+      "spec": "M8V",
+      "teffK": 2566,
+      "lumSolar": 0.000553,
+      "massSolar": 0.0898,
+      "radiusSolar": 0.1192,
+      "distLy": 40.66,
+      "ra": 346.6224,
+      "dec": -5.0414,
+      "defaultScaleAu": 0.085,
+      "compareNote": "整个七行星系统的最外轨道（h，0.062 AU）仅约水星轨道（0.387 AU）的 1/6，全员紧密锁死在恒星潮汐控制下。",
+      "note": "超冷红矮星七颗类地行星共振链，e/f/g 位于保守宜居带，是 JWST 透射光谱核心观测系统。",
+      "planets": [
+        { "name": "TRAPPIST-1 b", "letter": "b", "aAu": 0.01154, "periodDays": 1.511, "radiusEarth": 1.116, "massEarth": 1.374, "bondAlbedo": 0.10, "ecc": 0.006, "tidallyLocked": true, "phaseDeg": 24, "note": "JWST 热辐射观测提示裸岩或极薄大气" },
+        { "name": "TRAPPIST-1 c", "letter": "c", "aAu": 0.01580, "periodDays": 2.422, "radiusEarth": 1.097, "massEarth": 1.308, "bondAlbedo": 0.15, "ecc": 0.007, "tidallyLocked": true, "phaseDeg": 96, "note": "缺乏金星式超厚 CO₂ 大气证据" },
+        { "name": "TRAPPIST-1 d", "letter": "d", "aAu": 0.02227, "periodDays": 4.050, "radiusEarth": 0.788, "massEarth": 0.388, "bondAlbedo": 0.30, "ecc": 0.008, "tidallyLocked": true, "phaseDeg": 162, "note": "位于乐观宜居带内翼，质量约 0.39 M⊕" },
+        { "name": "TRAPPIST-1 e", "letter": "e", "aAu": 0.02925, "periodDays": 6.101, "radiusEarth": 0.920, "massEarth": 0.692, "bondAlbedo": 0.30, "ecc": 0.005, "tidallyLocked": true, "phaseDeg": 222, "note": "铁核占比高，被视为最似地球的候选体之一" },
+        { "name": "TRAPPIST-1 f", "letter": "f", "aAu": 0.03849, "periodDays": 9.208, "radiusEarth": 1.045, "massEarth": 1.039, "bondAlbedo": 0.30, "ecc": 0.010, "tidallyLocked": true, "phaseDeg": 286, "note": "位于保守宜居带中部，若具适度温室效应或存液态海洋" },
+        { "name": "TRAPPIST-1 g", "letter": "g", "aAu": 0.04683, "periodDays": 12.352, "radiusEarth": 1.129, "massEarth": 1.321, "bondAlbedo": 0.30, "ecc": 0.002, "tidallyLocked": true, "phaseDeg": 334, "note": "保守宜居带外侧的富挥发分超级地球边界" },
+        { "name": "TRAPPIST-1 h", "letter": "h", "aAu": 0.06189, "periodDays": 18.768, "radiusEarth": 0.755, "massEarth": 0.326, "bondAlbedo": 0.35, "ecc": 0.006, "tidallyLocked": true, "phaseDeg": 58, "note": "宜居带之外的冰质类地行星" }
+      ]
+    },
+    {
+      "id": "proxima",
+      "name": "Proxima Centauri",
+      "zh": "比邻星",
+      "spec": "M5.5Ve",
+      "teffK": 3042,
+      "lumSolar": 0.00155,
+      "massSolar": 0.1221,
+      "radiusSolar": 0.1542,
+      "distLy": 4.2465,
+      "ra": 217.4289,
+      "dec": -62.6795,
+      "defaultScaleAu": 0.095,
+      "compareNote": "比邻星 b 的轨道半径（0.049 AU）不到水星轨道的 1/8，一年仅有 11.2 个地球日，同时承受频繁耀斑高能辐射。",
+      "note": "距太阳最近的恒星（4.25 光年），活跃红矮星宜居带内拥有近地球质量行星 b。",
+      "planets": [
+        { "name": "Proxima d", "letter": "d", "aAu": 0.02885, "periodDays": 5.122, "radiusEarth": 0.81, "radiusApprox": true, "massEarth": 0.26, "massMin": true, "bondAlbedo": 0.20, "ecc": 0.04, "tidallyLocked": true, "phaseDeg": 135, "note": "亚地球质量候选体（视向速度估算半径）" },
+        { "name": "Proxima b", "letter": "b", "aAu": 0.04856, "periodDays": 11.186, "radiusEarth": 1.07, "radiusApprox": true, "massEarth": 1.07, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.02, "tidallyLocked": true, "phaseDeg": 32, "note": "保守宜居带近邻行星，受恒星耀斑与 XUV 剥蚀挑战" }
+      ]
+    },
+    {
+      "id": "kepler186",
+      "name": "Kepler-186",
+      "zh": "开普勒-186",
+      "spec": "M1V",
+      "teffK": 3755,
+      "lumSolar": 0.055,
+      "massSolar": 0.544,
+      "radiusSolar": 0.523,
+      "distLy": 582,
+      "ra": 298.6527,
+      "dec": 43.955,
+      "defaultScaleAu": 0.58,
+      "compareNote": "四颗内行星挤在水星轨道以内，而 Kepler-186f（0.432 AU）仅略大于水星轨道半径，却已处于该红矮星宜居带外缘。",
+      "note": "首颗在宜居带内确认的地球尺寸系外行星（Kepler-186f）所在系统。",
+      "planets": [
+        { "name": "Kepler-186 b", "letter": "b", "aAu": 0.0343, "periodDays": 3.887, "radiusEarth": 1.07, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 48, "note": "极近轨炽热类地行星" },
+        { "name": "Kepler-186 c", "letter": "c", "aAu": 0.0451, "periodDays": 7.267, "radiusEarth": 1.25, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 122, "note": "内侧岩石超级地球" },
+        { "name": "Kepler-186 d", "letter": "d", "aAu": 0.0781, "periodDays": 13.343, "radiusEarth": 1.40, "massEarth": null, "bondAlbedo": 0.20, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 205, "note": "系统内体积最大的行星" },
+        { "name": "Kepler-186 e", "letter": "e", "aAu": 0.110, "periodDays": 22.408, "radiusEarth": 1.27, "massEarth": null, "bondAlbedo": 0.22, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 288, "note": "宜居带内侧高温超级地球" },
+        { "name": "Kepler-186 f", "letter": "f", "aAu": 0.432, "periodDays": 129.944, "radiusEarth": 1.17, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.04, "tidallyLocked": "likely", "phaseDeg": 18, "note": "首颗确认的宜居带地球尺度行星，位于保守宜居带外缘" }
+      ]
+    },
+    {
+      "id": "kepler442",
+      "name": "Kepler-442",
+      "zh": "开普勒-442",
+      "spec": "K5V",
+      "teffK": 4402,
+      "lumSolar": 0.117,
+      "massSolar": 0.61,
+      "radiusSolar": 0.60,
+      "distLy": 1206,
+      "ra": 285.3663,
+      "dec": 39.2797,
+      "defaultScaleAu": 0.78,
+      "compareNote": "K 型矮星宜居带明显外扩至 0.35–0.65 AU，处于水星与金星轨道之间，潮汐锁定概率大幅降低。",
+      "note": "经典 K 型主序星宜居带样本，宿主星活动远比晚型红矮星温和且寿命更长。",
+      "planets": [
+        { "name": "Kepler-442 b", "letter": "b", "aAu": 0.409, "periodDays": 112.305, "radiusEarth": 1.34, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.04, "tidallyLocked": false, "phaseDeg": 38, "note": "高宜居指数超级地球，入射通量约 0.70 S⊕" }
+      ]
+    },
+    {
+      "id": "k2_18",
+      "name": "K2-18",
+      "zh": "K2-18",
+      "spec": "M2.5V",
+      "teffK": 3457,
+      "lumSolar": 0.0234,
+      "massSolar": 0.495,
+      "radiusSolar": 0.4445,
+      "distLy": 124,
+      "ra": 172.5605,
+      "dec": 7.5884,
+      "defaultScaleAu": 0.32,
+      "compareNote": "K2-18 b 位于 0.159 AU（不到水星轨道一半），接收接近地球的辐照通量（~0.93 S⊕）。",
+      "note": "JWST 在 K2-18 b 富氢大气中检出甲烷与二氧化碳，引发“海洋-富氢大气世界（Hycean）”研究热潮。",
+      "planets": [
+        { "name": "K2-18 c", "letter": "c", "aAu": 0.0670, "periodDays": 8.962, "radiusEarth": 2.36, "radiusApprox": true, "massEarth": 5.62, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.05, "tidallyLocked": true, "phaseDeg": 146, "note": "内侧亚海王星（半径为经验估算）" },
+        { "name": "K2-18 b", "letter": "b", "aAu": 0.1591, "periodDays": 32.940, "radiusEarth": 2.61, "massEarth": 8.63, "bondAlbedo": 0.30, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 28, "note": "保守宜居带亚海王星，JWST 检出 CH₄ 与 CO₂" }
+      ]
+    },
+    {
+      "id": "toi700",
+      "name": "TOI-700",
+      "zh": "TOI-700",
+      "spec": "M2V",
+      "teffK": 3480,
+      "lumSolar": 0.0233,
+      "massSolar": 0.416,
+      "radiusSolar": 0.420,
+      "distLy": 101.4,
+      "ra": 97.0968,
+      "dec": -65.5793,
+      "defaultScaleAu": 0.32,
+      "compareNote": "TESS 发现的四行星系统，全部轨道均在水星半长轴（0.387 AU）的 43% 以内，却横跨了乐观与保守宜居带。",
+      "note": "相对宁静的南天极附近红矮星系统，同时拥有两颗地球尺度的宜居带行星 e 与 d。",
+      "planets": [
+        { "name": "TOI-700 b", "letter": "b", "aAu": 0.0677, "periodDays": 9.977, "radiusEarth": 0.914, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.03, "tidallyLocked": true, "phaseDeg": 42, "note": "内侧高温类地行星" },
+        { "name": "TOI-700 c", "letter": "c", "aAu": 0.0929, "periodDays": 16.051, "radiusEarth": 2.60, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.03, "tidallyLocked": true, "phaseDeg": 130, "note": "中等轨道亚海王星" },
+        { "name": "TOI-700 e", "letter": "e", "aAu": 0.134, "periodDays": 27.809, "radiusEarth": 0.953, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.06, "tidallyLocked": true, "phaseDeg": 226, "note": "乐观宜居带内翼地球尺寸行星" },
+        { "name": "TOI-700 d", "letter": "d", "aAu": 0.1633, "periodDays": 37.424, "radiusEarth": 1.073, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.04, "tidallyLocked": true, "phaseDeg": 312, "note": "保守宜居带核心目标，辐照通量约 0.87 S⊕" }
+      ]
+    },
+    {
+      "id": "lhs1140",
+      "name": "LHS 1140",
+      "zh": "LHS 1140",
+      "spec": "M4.5V",
+      "teffK": 3096,
+      "lumSolar": 0.0038,
+      "massSolar": 0.184,
+      "radiusSolar": 0.2159,
+      "distLy": 48.8,
+      "ra": 11.2471,
+      "dec": -15.2715,
+      "defaultScaleAu": 0.16,
+      "compareNote": "LHS 1140 b 轨道半径不足 0.1 AU（约水星的 1/4），但接受的恒星辐射仅约地球的 42%。",
+      "note": "极低耀斑活动的中晚型红矮星，LHS 1140 b 是目前最具代表性的液态水海洋世界候选体之一。",
+      "planets": [
+        { "name": "LHS 1140 c", "letter": "c", "aAu": 0.0270, "periodDays": 3.778, "radiusEarth": 1.272, "massEarth": 1.91, "bondAlbedo": 0.18, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 188, "note": "高密度内侧岩石行星" },
+        { "name": "LHS 1140 b", "letter": "b", "aAu": 0.0946, "periodDays": 24.737, "radiusEarth": 1.730, "massEarth": 5.60, "bondAlbedo": 0.30, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 24, "note": "保守宜居带内强力液态水海洋/冰水世界候选体" }
+      ]
+    },
+    {
+      "id": "55cnc",
+      "name": "55 Cancri A",
+      "zh": "巨蟹座 55",
+      "spec": "G8V",
+      "teffK": 5172,
+      "lumSolar": 0.582,
+      "massSolar": 0.905,
+      "radiusSolar": 0.943,
+      "distLy": 41.06,
+      "ra": 133.1492,
+      "dec": 28.3308,
+      "defaultScaleAu": 1.85,
+      "compareNote": "与红矮星形成鲜明对照：类日恒星宜居带扩展至 0.74–1.34 AU，55 Cancri f 的轨道（0.771 AU）与金星（0.723 AU）极为接近。",
+      "note": "经典类太阳恒星五行星系统（外侧巨行星 d 位于约 5.96 AU），呈现熔岩超级地球与温带巨行星并存的多样性。",
+      "planets": [
+        { "name": "55 Cnc e", "letter": "e", "aAu": 0.01544, "periodDays": 0.7365, "radiusEarth": 1.875, "massEarth": 7.99, "bondAlbedo": 0.10, "ecc": 0.05, "tidallyLocked": true, "phaseDeg": 16, "note": "超短周期熔岩超级地球（公转仅 17.7 小时）" },
+        { "name": "55 Cnc b", "letter": "b", "aAu": 0.1134, "periodDays": 14.652, "radiusEarth": null, "massEarth": 264.0, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 102, "note": "热木星级气态巨行星" },
+        { "name": "55 Cnc c", "letter": "c", "aAu": 0.2373, "periodDays": 44.399, "radiusEarth": null, "massEarth": 54.5, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.03, "tidallyLocked": "likely", "phaseDeg": 195, "note": "土星级内层气态行星" },
+        { "name": "55 Cnc f", "letter": "f", "aAu": 0.7708, "periodDays": 259.88, "radiusEarth": null, "massEarth": 47.0, "massMin": true, "bondAlbedo": 0.34, "ecc": 0.08, "tidallyLocked": false, "phaseDeg": 292, "note": "位于保守宜居带内的气态巨行星，其潜在大卫星备受讨论" },
+        { "name": "55 Cnc d", "letter": "d", "aAu": 5.957, "periodDays": 5574.2, "radiusEarth": null, "massEarth": 990.0, "massMin": true, "bondAlbedo": 0.45, "ecc": 0.13, "tidallyLocked": false, "phaseDeg": 68, "note": "外侧类木星气态巨行星（超出内太阳系标尺）" }
+      ]
+    },
+    {
+      "id": "teegarden",
+      "name": "Teegarden's Star",
+      "zh": "蒂加登星",
+      "spec": "M7V",
+      "teffK": 2904,
+      "lumSolar": 0.00073,
+      "massSolar": 0.097,
+      "radiusSolar": 0.120,
+      "distLy": 12.5,
+      "ra": 43.2537,
+      "dec": 16.8813,
+      "defaultScaleAu": 0.105,
+      "compareNote": "最外侧行星 d（0.079 AU）仅相当于水星轨道的 1/5，两颗宜居带类地候选体 b 与 c 的全年分别只有 4.9 天与 11.4 天。",
+      "note": "极近邻超冷红矮星（12.5 光年），拥有两颗高质量置信度的宜居带岩石行星候选体。",
+      "planets": [
+        { "name": "Teegarden b", "letter": "b", "aAu": 0.0259, "periodDays": 4.906, "radiusEarth": 1.02, "radiusApprox": true, "massEarth": 1.05, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.03, "tidallyLocked": true, "phaseDeg": 34, "note": "保守宜居带内缘，接收辐照约 1.09 S⊕" },
+        { "name": "Teegarden c", "letter": "c", "aAu": 0.0455, "periodDays": 11.416, "radiusEarth": 1.04, "radiusApprox": true, "massEarth": 1.11, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.04, "tidallyLocked": true, "phaseDeg": 164, "note": "保守宜居带外缘，接收辐照约 0.35 S⊕" },
+        { "name": "Teegarden d", "letter": "d", "aAu": 0.0791, "periodDays": 26.13, "radiusEarth": 0.94, "radiusApprox": true, "massEarth": 0.82, "massMin": true, "bondAlbedo": 0.35, "ecc": 0.07, "tidallyLocked": true, "phaseDeg": 274, "note": "宜居带之外的低温岩石行星" }
+      ]
+    },
+    {
+      "id": "ross128",
+      "name": "Ross 128",
+      "zh": "罗斯 128",
+      "spec": "M4V",
+      "teffK": 3192,
+      "lumSolar": 0.00362,
+      "massSolar": 0.168,
+      "radiusSolar": 0.1967,
+      "distLy": 11.01,
+      "ra": 176.935,
+      "dec": 0.8046,
+      "defaultScaleAu": 0.125,
+      "compareNote": "Ross 128 b 仅距宿主星 0.050 AU（不到水星轨道的 13%），但因宿主星极其宁静，辐射环境较比邻星更友好。",
+      "note": "距太阳仅 11 光年的温和红矮星，目前正向太阳系缓慢接近。",
+      "planets": [
+        { "name": "Ross 128 b", "letter": "b", "aAu": 0.0496, "periodDays": 9.866, "radiusEarth": 1.11, "radiusApprox": true, "massEarth": 1.40, "massMin": true, "bondAlbedo": 0.30, "ecc": 0.12, "tidallyLocked": true, "phaseDeg": 44, "note": "乐观宜居带内翼，温和红矮星近邻候选体" }
+      ]
+    }
+  ]
+}
