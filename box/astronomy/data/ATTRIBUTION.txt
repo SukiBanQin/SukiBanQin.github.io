@@ -21,3 +21,9 @@
    - 数据整理自 NASA Exoplanet Archive（含 TRAPPIST-1、Proxima Centauri、Kepler-186、Kepler-442、K2-18、TOI-700、LHS 1140、55 Cancri A、Teegarden's Star、Ross 128）与公开发表同行评议参数。
    - "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
    - 宜居带边界模型依据 Kopparapu et al. (2013, ApJ 765, 131; 2014, ApJ 787, L29) 1 M⊕ 四次多项式参数化公式离线计算。
+
+6. `missions.json`（28 个太阳系生命探测代表性深空任务离线快照，覆盖 CNSA / NASA / ESA / JAXA / 国际合作）
+   - 数据整理自公开航天机构任务档案（CNSA 探月与深空工程、NASA Science / NSSDC、ESA Science & Exploration、JAXA ISAS）及已发表科学总结；未来或研制阶段任务明确标注为预计/规划年份。
+
+7. 三氧同位素参考值（内置于 `observatory-ephemeris.js` 的 `OXYGEN_ISOTOPE_BODIES`）
+   - 参考 Clayton (1993, 2003)、Clayton & Mayeda (1999, *Geochim. Cosmochim. Acta*)、Franchi et al. (1999, SNC 火星陨石)、McKeegan et al. (2011, *Science* Genesis 太阳光球层推算)、Greenwood, Franchi et al. (2023, *Nature Astronomy* Ryugu 龙宫全岩均值) 与 OSIRIS-REx / Glavin et al. (2025, *Nature Astronomy* Bennu 贝努样本) 公开文献数据。

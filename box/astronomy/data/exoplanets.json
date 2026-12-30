@@ -76,9 +76,9 @@
       "compareNote": "四颗内行星挤在水星轨道以内，而 Kepler-186f（0.432 AU）仅略大于水星轨道半径，却已处于该红矮星宜居带外缘。",
       "note": "首颗在宜居带内确认的地球尺寸系外行星（Kepler-186f）所在系统。",
       "planets": [
-        { "name": "Kepler-186 b", "letter": "b", "aAu": 0.0343, "periodDays": 3.887, "radiusEarth": 1.07, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 48, "note": "极近轨炽热类地行星" },
-        { "name": "Kepler-186 c", "letter": "c", "aAu": 0.0451, "periodDays": 7.267, "radiusEarth": 1.25, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 122, "note": "内侧岩石超级地球" },
-        { "name": "Kepler-186 d", "letter": "d", "aAu": 0.0781, "periodDays": 13.343, "radiusEarth": 1.40, "massEarth": null, "bondAlbedo": 0.20, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 205, "note": "系统内体积最大的行星" },
+        { "name": "Kepler-186 b", "letter": "b", "aAu": 0.0378, "periodDays": 3.887, "radiusEarth": 1.07, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 48, "note": "极近轨炽热类地行星" },
+        { "name": "Kepler-186 c", "letter": "c", "aAu": 0.0574, "periodDays": 7.267, "radiusEarth": 1.25, "massEarth": null, "bondAlbedo": 0.15, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 122, "note": "内侧岩石超级地球" },
+        { "name": "Kepler-186 d", "letter": "d", "aAu": 0.0861, "periodDays": 13.343, "radiusEarth": 1.40, "massEarth": null, "bondAlbedo": 0.20, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 205, "note": "系统内体积最大的行星" },
         { "name": "Kepler-186 e", "letter": "e", "aAu": 0.110, "periodDays": 22.408, "radiusEarth": 1.27, "massEarth": null, "bondAlbedo": 0.22, "ecc": 0.0, "tidallyLocked": true, "phaseDeg": 288, "note": "宜居带内侧高温超级地球" },
         { "name": "Kepler-186 f", "letter": "f", "aAu": 0.432, "periodDays": 129.944, "radiusEarth": 1.17, "massEarth": null, "bondAlbedo": 0.30, "ecc": 0.04, "tidallyLocked": "likely", "phaseDeg": 18, "note": "首颗确认的宜居带地球尺度行星，位于保守宜居带外缘" }
       ]
